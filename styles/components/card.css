@@ -1,0 +1,26 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 24px;
+  max-width: 320px;
+  padding: 16px 16px 40px;
+  background-color: var(--color-white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+}
+
+.card__image {
+  display: block;
+  border-radius: var(--border-radius-small);
+  max-width: 100%;
+  height: auto;
+}
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+  max-width: 256px;
+  text-align: center;
+}

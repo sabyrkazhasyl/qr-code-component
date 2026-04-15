@@ -8,7 +8,7 @@
   --border-radius: 20px;
   --border-radius-small: 10px;
 
-  --sshadow: 0 25px 25px 0 hsl(0 0% 0% / 0.05);
+  --shadow: 0 25px 25px 0 hsl(0 0% 0% / 0.05);
 
   --font-family: 'Outfit';
 }
